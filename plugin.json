@@ -1,7 +1,7 @@
 {
   "name": "sentry",
   "displayName": "Sentry",
-  "version": "1.4.7-dev.14.gabe60c2e",
+  "version": "1.4.7-dev.15.gc823afda",
   "description": "Set up Sentry monitoring, investigate production errors, and configure alerts and releases with expert skills and live context from your Sentry projects.",
   "logo": "assets/logo.svg",
   "suggestedPrompts": [
